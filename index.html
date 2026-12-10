@@ -1,16 +1,65 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-  <meta charset="UTF-8">
-  <title>BruceNeo 的个人主页</title>
-  <style>
-    body { font-family: sans-serif; max-width: 600px; margin: 60px auto; padding: 0 20px; line-height: 1.8; }
-    h1 { color: #24292f; }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KamadoTanjiro · 个人主页</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body {
+    font-family: -apple-system, "Segoe UI", "Microsoft YaHei", sans-serif;
+    background: linear-gradient(135deg, #eef2ff 0%, #f6f8fa 100%);
+    color: #24292f;
+    line-height: 1.7;
+    min-height: 100vh;
+    padding: 40px 20px;
+  }
+  .wrap { max-width: 640px; margin: 0 auto; }
+  .card {
+    background: #fff;
+    border: 1px solid #d7dde4;
+    border-radius: 12px;
+    padding: 32px;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.06);
+  }
+  h1 { font-size: 28px; margin-bottom: 8px; }
+  .subtitle { color: #57606a; margin-bottom: 24px; }
+  .tag {
+    display: inline-block;
+    background: #ddf4ff;
+    color: #0969da;
+    border-radius: 20px;
+    padding: 2px 12px;
+    font-size: 14px;
+    margin-right: 8px;
+  }
+  section { margin-top: 24px; }
+  h2 { font-size: 18px; border-bottom: 1px solid #d8dee4; padding-bottom: 6px; margin-bottom: 10px; }
+  a { color: #0969da; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  footer { margin-top: 28px; color: #57606a; font-size: 14px; }
+</style>
 </head>
 <body>
-  <h1>你好，我是 BruceNeo</h1>
-  <p>计算机专业学生，正在学习 Git 和 GitHub。</p>
-  <p>这是我的第一个 GitHub Pages 主页。</p>
+<div class="wrap">
+  <div class="card">
+    <h1>你好，我是 KamadoTanjiro 👋</h1>
+    <p class="subtitle">计算机专业学生 · 正在学习 Git 和 GitHub</p>
+    <div>
+      <span class="tag">Git</span>
+      <span class="tag">GitHub</span>
+      <span class="tag">Web</span>
+    </div>
+    <section>
+      <h2>关于我</h2>
+      <p>这是我亲手做的第一个网页，通过 GitHub Pages 上线。从这里开始，一点点把技术树点满。</p>
+    </section>
+    <section>
+      <h2>我的链接</h2>
+      <p><a href="https://github.com/BruceNeo">GitHub 主页</a></p>
+    </section>
+    <footer>用 HTML + CSS 手写 · 2026</footer>
+  </div>
+</div>
 </body>
 </html>
