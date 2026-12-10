@@ -17,27 +17,29 @@
   .wrap { max-width: 640px; margin: 0 auto; }
   .card {
     background: #fff;
-    border: 1px solid #d7dde4;
+    border: 1px solid #d0d7de;
     border-radius: 12px;
-    padding: 32px;
-    box-shadow: 0 4px 16px rgba(0,0,0,0.06);
+    padding: 28px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.05);
   }
-  h1 { font-size: 28px; margin-bottom: 8px; }
-  .subtitle { color: #57606a; margin-bottom: 24px; }
-  .tag {
-    display: inline-block;
-    background: #ddf4ff;
-    color: #0969da;
-    border-radius: 20px;
-    padding: 2px 12px;
-    font-size: 14px;
-    margin-right: 8px;
-  }
-  section { margin-top: 24px; }
-  h2 { font-size: 18px; border-bottom: 1px solid #d8dee4; padding-bottom: 6px; margin-bottom: 10px; }
+  h1 { font-size: 26px; margin-bottom: 6px; }
+  .subtitle { color: #57606a; margin-bottom: 18px; }
+  .badges { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 24px; }
+  .badge { font-size: 13px; padding: 3px 11px; border-radius: 20px; color: #fff; }
+  .b-blue { background: #0969da; }
+  .b-green { background: #1a7f37; }
+  .b-amber { background: #9a6700; }
+  .b-purple { background: #8250df; }
+  h2 { font-size: 17px; border-bottom: 1px solid #d8dee4; padding-bottom: 6px; margin: 22px 0 12px; }
+  .skill { margin-bottom: 14px; }
+  .skill-label { display: flex; justify-content: space-between; font-size: 14px; margin-bottom: 5px; }
+  .skill-label span:last-child { color: #57606a; }
+  .bar { height: 8px; background: #eaeef2; border-radius: 20px; overflow: hidden; }
+  .bar i { display: block; height: 100%; border-radius: 20px; }
   a { color: #0969da; text-decoration: none; }
   a:hover { text-decoration: underline; }
-  footer { margin-top: 28px; color: #57606a; font-size: 14px; }
+  footer { margin-top: 24px; color: #57606a; font-size: 13px; }
 </style>
 </head>
 <body>
@@ -45,19 +47,33 @@
   <div class="card">
     <h1>你好，我是 KamadoTanjiro 👋</h1>
     <p class="subtitle">计算机专业学生 · 正在学习 Git 和 GitHub</p>
-    <div>
-      <span class="tag">Git</span>
-      <span class="tag">GitHub</span>
-      <span class="tag">Web</span>
+    <div class="badges">
+      <span class="badge b-blue">Git</span>
+      <span class="badge b-green">GitHub</span>
+      <span class="badge b-amber">HTML</span>
+      <span class="badge b-purple">CSS</span>
     </div>
-    <section>
-      <h2>关于我</h2>
-      <p>这是我亲手做的第一个网页，通过 GitHub Pages 上线。从这里开始，一点点把技术树点满。</p>
-    </section>
-    <section>
-      <h2>我的链接</h2>
-      <p><a href="https://github.com/BruceNeo">GitHub 主页</a></p>
-    </section>
+
+    <h2>技能熟练度</h2>
+    <div class="skill">
+      <div class="skill-label"><span>Git 基础操作</span><span>85%</span></div>
+      <div class="bar"><i style="width:85%; background:#0969da;"></i></div>
+    </div>
+    <div class="skill">
+      <div class="skill-label"><span>分支与协作</span><span>70%</span></div>
+      <div class="bar"><i style="width:70%; background:#1a7f37;"></i></div>
+    </div>
+    <div class="skill">
+      <div class="skill-label"><span>HTML + CSS</span><span>50%</span></div>
+      <div class="bar"><i style="width:50%; background:#9a6700;"></i></div>
+    </div>
+
+    <h2>关于我</h2>
+    <p>这是我亲手做的个人主页，通过 GitHub Pages 上线。从这里开始，一点点把技术树点满。</p>
+
+    <h2>我的链接</h2>
+    <p><a href="https://github.com/BruceNeo">GitHub 主页</a></p>
+
     <footer>用 HTML + CSS 手写 · 2026</footer>
   </div>
 </div>
